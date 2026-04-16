@@ -21,7 +21,7 @@ files = {
 }
 
 
-DATA_PATH = "/Users/dhruvtiwari/Desktop/olist E-commerce/olist dataset/"  # update this
+DATA_PATH = "/PATH/TO/YOUR/olist E-commerce/olist dataset/"  
 
 for filename, table in files.items():
     print(f"Loading {filename} → {table}...")
